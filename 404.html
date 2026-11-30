@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сторінку не знайдено — INFINITO</title>
+  <meta name="description" content="Такої сторінки немає. Поверніться на головну сторінку портфоліо INFINITO — інтер’єрна, предметна та editorial-фотографія.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#111110">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;800&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#111110; --text:#F1EFEA; --text-secondary:#9B9891; --accent:#B58A62; --border:#343330;
+            --gutter: clamp(20px, 4vw, 56px); }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { background: var(--bg); color: var(--text); }
+    body { margin: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column;
+           font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+           line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    header { padding: 28px var(--gutter); border-bottom: 1px solid var(--border); }
+    .brand { font-size: .9375rem; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; display: inline-block; padding-block: 10px; }
+    main { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 64px var(--gutter); }
+    .code { font-size: .75rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--text-secondary); }
+    h1 { margin: 16px 0 20px; font-size: clamp(2.5rem, 8vw, 6rem); line-height: 1.05; font-weight: 800; letter-spacing: -.02em; }
+    h1 em { font-family: 'Playfair Display', Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 400; color: var(--accent); }
+    p { margin: 0 0 32px; max-width: 46ch; color: var(--text-secondary); }
+    .btn { display: inline-flex; align-items: center; gap: 10px; align-self: flex-start; min-height: 48px; padding: 14px 22px;
+           border: 1px solid var(--accent); background: rgba(181,138,98,.1); font-size: .875rem; font-weight: 500; letter-spacing: .04em;
+           transition: color .3s ease, background-color .3s ease; }
+    .btn:hover, .btn:focus-visible { color: var(--accent); background: rgba(181,138,98,.08); }
+  </style>
+</head>
+<body>
+  <header><a class="brand" href="/">INFINITO</a></header>
+  <main>
+    <span class="code">Помилка 404</span>
+    <h1>Сторінку <em>не знайдено</em></h1>
+    <p>Можливо, адресу введено з помилкою або сторінку було переміщено. Поверніться на головну — там усі проєкти та контакти.</p>
+    <a class="btn" href="/"><span>На головну сторінку</span><span aria-hidden="true">↗</span></a>
+  </main>
+</body>
+</html>
